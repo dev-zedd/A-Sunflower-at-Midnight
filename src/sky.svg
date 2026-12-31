@@ -1,0 +1,25 @@
+<svg viewBox="0 0 600 610" aria-hidden="true" class="sky" xmlns="http://www.w3.org/2000/svg" stroke="#ffda8c" fill="#ffcf69" stroke-linecap="round" stroke-linejoin="round">
+ <defs>
+  <path id="shine" d="M0-13Q.5-1 9-.5Q1 0 .3 12Q-.5.5-8 0Q0-.6 0-13Z"/>
+  <path id="glint" d="M0-10L0 8M-6-.7L6-1M-2-4L3 3M-2 2L2-4" fill="none"/>
+ </defs>
+ <g opacity=".84">
+  <use href="#shine" transform="translate(72 152) rotate(8) scale(.98)"/>
+  <use href="#shine" transform="translate(178 39) rotate(-7) scale(.53)"/>
+  <use href="#glint" transform="translate(102 77) rotate(-10) scale(.85)"/>
+  <use href="#shine" transform="translate(468 63) rotate(6) scale(1.02)"/>
+  <use href="#shine" transform="translate(560 215) rotate(-5) scale(.67)"/>
+  <use href="#glint" transform="translate(519 135) rotate(-3) scale(.66)"/>
+  <use href="#shine" transform="translate(50 275) scale(.54)"/>
+  <use href="#glint" transform="translate(87 346) scale(.75)"/>
+ </g>
+ <g opacity=".62" stroke-width=".7">
+  <circle cx="133" cy="56" r="1.6"/><circle cx="86" cy="173" r=".8"/><circle cx="41" cy="133" r="1.4"/><circle cx="73" cy="95" r=".55"/><circle cx="128" cy="84" r=".7"/><circle cx="52" cy="211" r="1.6"/><circle cx="80" cy="253" r="1.3"/><circle cx="31" cy="309" r="1.35"/><circle cx="49" cy="359" r=".8"/><circle cx="203" cy="20" r="1"/><circle cx="230" cy="38" r="1.4"/>
+  <circle cx="365" cy="26" r="1.7"/><circle cx="376" cy="14" r=".6"/><circle cx="437" cy="52" r="1.1"/><circle cx="489" cy="45" r="1.8"/><circle cx="556" cy="98" r="1.2"/><circle cx="485" cy="103" r=".6"/><circle cx="520" cy="181" r="1.4"/><circle cx="546" cy="255" r="1.3"/><circle cx="567" cy="311" r=".6"/><circle cx="506" cy="220" r=".4"/>
+  <circle cx="104" cy="131" r=".5"/><circle cx="466" cy="92" r=".6"/><circle cx="576" cy="177" r=".7"/><circle cx="24" cy="247" r=".5"/><circle cx="101" cy="309" r=".8"/>
+ </g>
+ <g fill="none" opacity=".43" stroke-width=".89">
+  <path d="M112 154Q151 51 286 31M339 31Q440 48 479 137M113 318Q84 245 107 171M406 406Q345 444 276 439M377 45Q479 85 500 198M115 141Q160 55 257 37M173 84Q153 101 141 124M423 398Q476 362 495 290"/>
+  <path d="M107 176Q94 223 100 256M108 156Q153 56 261 32M312 29Q387 31 434 80M161 377Q236 446 327 436M376 427Q453 398 487 323"/>
+ </g>
+</svg>

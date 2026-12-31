@@ -1,0 +1,8 @@
+<svg class="signature" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 155 98" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#3b3532" stroke-width="1.45" role="img" aria-label="signed with a little ink drawing of the black cat, pollen still on his nose">
+ <path stroke-width="1" d="M9 85q51 2 115-1M41 88l98-2M15 81l22 1"/>
+ <path fill="#332f2e" d="M37 76Q35 52 65 40L74 28L73 9Q78 10 85 20Q88 18 92 19L103 12L102 26L110 32Q109 41 97 43L94 55L91 52L85 80Q96 83 88 85L49 84C14 95 9 65 19 63Q24 63 23 70Q27 81 37 76Z"/>
+ <path stroke-width=".75" d="M20 61Q12 62 13 71M18 75Q21 83 34 83M35 77Q33 54 61 41M52 50L68 32M63 40L70 28M61 44L80 21M85 19L72 6L73 28M90 17L105 10L102 23M98 36Q112 36 121 46M98 39Q110 41 116 52M104 35Q115 33 125 36"/>
+ <path stroke="#fdf6e9" opacity=".6" stroke-width=".8" d="M38 71L56 53L40 76L63 48L44 79L65 54L50 79L74 47L56 76L76 53L60 79L81 55L66 80L83 61L72 81L81 70L78 81M63 51L80 30L71 46L88 26L78 44L89 31M75 20L75 13L80 20M23 80Q26 84 35 82M91 35L101 37M91 39l7 4"/>
+ <path d="M92 28Q96 31 98 27" stroke="#fcf6eb"/>
+ <circle cx="109" cy="32" r="3.6" fill="#f9b71a" stroke="#b47221" stroke-width=".6"/>
+</svg>

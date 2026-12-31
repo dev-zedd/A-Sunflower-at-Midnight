@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0a1325">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <title>A Sunflower at Midnight · for Aki</title>
+  <link rel="icon" type="image/svg+xml" href="assets/cat.svg">
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/caveat-latin-500-normal.woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/meadow.webp">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="story.js"></script>
+</head>
+<body>
+<main>
+  <section class="cover" aria-label="A sunflower at midnight">
+    <div class="title-page">
+      <h1 class="dedication">for aki
+        <svg viewBox="0 0 280 94" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round">
+          <path stroke-width="2.1" d="M35 36 21 25M36 48 9 46M40 59 26 65M238 29l12-13M244 40l24-6M246 51l14 4"/>
+          <path opacity=".6" stroke-width="1.1" d="m24 26 13 12M14 44l20 4M27 66l8-5M240 30l8-11M248 40l22-5M249 51l13 6"/>
+          <path stroke-width="2.2" d="M91 82Q141 74 218 78"/>
+          <path stroke-width="1.25" d="M113 85Q157 78 195 82"/>
+        </svg>
+      </h1>
+      <button type="button" id="midnight" aria-label="tap for midnight" aria-describedby="clock-intro">
+        <span class="stage">
+          {{sky}}
+          {{tail}}
+          <span class="dial">{{clock}}</span>
+          {{cats}}
+          {{dinosaurs}}
+        </span>
+        <span class="greeting">
+          <span class="greeting-line">hey, aki. i made you something.</span>
+          <span class="invitation">tap for midnight
+            <svg viewBox="0 0 278 76" fill="none" stroke="currentColor" stroke-linecap="round" aria-hidden="true">
+              <path stroke-width="1.9" d="M225 14C183-1 54 3 27 23C-5 45 34 68 113 69C197 71 246 57 245 37Q244 22 211 15"/>
+              <path stroke-width=".96" opacity=".78" d="M247 38Q242 66 137 72C64 75 15 59 17 40C17 22 79 6 146 8Q204 8 232 19"/>
+              <path stroke-width="2.2" d="M253 23l11-9M256 33l17-3M257 42l12 4"/>
+            </svg>
+          </span>
+        </span>
+      </button>
+      <span class="reader" id="clock-intro">hey, aki. i made you something. a black cat watches a clock with twelve gold petals. a striped tail peeks out behind it.</span>
+      <div class="after-bloom" hidden>
+        <p class="reader" role="status">the clock blooms. a long-necked dinosaur helps the little t. rex touch the last petal. they high-five as two cats touch noses, leaving pollen on the black cat.</p>
+        <p class="greeting-line">your first sunflower of {{year}}.</p>
+        <button class="tag" id="note" type="button" aria-expanded="false" aria-controls="letter">
+          <svg aria-hidden="true" viewBox="0 0 218 76" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M36 37Q-5 17 10 9Q24 6 29 38Q1 49 5 33Q8 20 31 37L6 51" stroke="#caa571" stroke-width="1.6"/>
+            <path d="M22 41L47 13L210 12L208 65L45 66Z" fill="#f7e9c6" stroke="#d5b880" stroke-width="2"/>
+            <path d="M18 42L45 11L124 14M179 10L212 11L211 62M43 68L147 65M46 16L28 41L47 62L205 61L206 16Z" stroke="#b49a72" stroke-width=".8"/>
+            <circle cx="43" cy="40" r="5.5" fill="#0e1928" stroke="#cf9d46" stroke-width="2"/>
+            <path d="M44 39C34 43 12 46 12 30M45 40Q28 49 15 37" stroke="#bd8b51" stroke-width="1.9"/>
+          </svg>
+          <span>a note for you</span>
+        </button>
+      </div>
+    </div>
+  </section>
+  <article id="letter" hidden aria-label="a note for you">
+    <div class="writing" id="letter-top" tabindex="-1">
+      <p>happy new year, aki.</p>
+      <p>i wanted to give you your first sunflower of {{year}}.<br>this counts, right?</p>
+      <p>sometimes i wish we’d met a little sooner.</p>
+      <p>i think about how we both tried so hard to make things work with the wrong people, and i kinda wanna go back and tell us both, “wait till you meet each other.”</p>
+      <p>and now you’re finally here, aki.</p>
+      <p>i hope this year is kind to you. i hope something you’ve been quietly wishing for finally happens. and when it does, i wanna hear every little detail.</p>
+      <p>i’m so glad we found each other.</p>
+      {{signature}}
+    </div>
+    <div id="corner" class="page-width">
+      {{fold}}
+      <span class="rawr">rawr?</span>
+      <button type="button" class="pencil-link" id="answer" aria-controls="surprise" aria-expanded="false">meow</button>
+      <span class="reply" role="status"></span>
+      <p class="reader">a little t. rex is sitting on a folded corner at the end of two trails of footprints.</p>
+    </div>
+    <div id="surprise" hidden>
+      <section class="page-width" aria-label="kimchi in the sunflowers">
+        <p class="ink setup" tabindex="-1">i told him to bring you a little kimchi.</p>
+        <div class="drawing ivory" id="kimchi">
+          <img alt="among the sunflowers, both cats look on as a tiny t. rex tries to push a jar of kimchi almost as tall as they are." width="1536" height="1024" loading="lazy" src="assets/kimchi.png">
+          <video muted playsinline preload="metadata" aria-hidden="true" data-src="assets/kimchi.mp4"></video>
+          <button type="button" class="finish" aria-label="show the finished sketch"><span class="reader">show the finished sketch</span></button>
+          <button type="button" id="whisper" aria-label="hear the little t. rex’s secret" hidden></button>
+        </div>
+        <p class="ink punchline" aria-live="polite">he said he knows you better than that.</p>
+        <div class="whispers ink" aria-live="polite" hidden><span>meow</span><span>rawr.</span></div>
+      </section>
+      <section class="dedication-song" aria-label="little things">
+        <div class="cassette">
+          {{cassette}}
+          <span class="tape-label">little things · one direction</span>
+        </div>
+        <div class="player" {{musicControls}}>
+          <audio data-src="{{track}}" preload="none"></audio>
+          <button type="button" id="play" aria-label="play little things">
+            <svg viewBox="0 0 40 40" aria-hidden="true"><path class="play" d="M13 7Q26 14 32 20L13 33Z M16 12l-1 17 13-9Z"/><path class="pause" d="M11 8l5 1v23l-5 .2ZM24 8l5 .1-.8 24-5-.3Z"/></svg>
+          </button>
+          <button type="button" id="sound" aria-label="mute">
+            <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 16l6-.7L21 7l-.4 26-10-8L5 25Z M8 19l2-1M8 22l8-6M12 22l5-4M15 23l2-2"/><path class="waves" d="M26 14q6 6 0 12M30 10q11 10 0 20"/><path class="muted" d="M26 15l10 10M26 25l10-10"/></svg>
+          </button>
+        </div>
+        <p class="audio-status" role="status"></p>
+        <div class="writing postscript">
+          <p>aki, the next time you play your favorite song, i wanna be there.</p>
+          <p>i’d probably spend more time looking at you than actually listening, trying to figure out which part you love most just by the way you smile.</p>
+          <p>i love that it’s called <em>little things</em>.</p>
+          <p>i think what i’m looking forward to most this year is getting to know more of yours.</p>
+        </div>
+      </section>
+    </div>
+  </article>
+  <section id="ending" hidden aria-label="aki’s midnight garden">
+    <p class="ink">i was only going to draw you one.</p>
+    <div class="drawing portrait" id="garden">
+      <img alt="two cats lean into one another beneath an enormous golden sunflower. in the grass a brachiosaurus watches over a sleeping t. rex under a petal." width="1080" height="1920" loading="lazy" src="assets/garden.png">
+      <video muted playsinline preload="metadata" data-src="assets/garden.mp4" aria-hidden="true"></video>
+      <button type="button" class="finish" aria-label="show the finished sketch"><span class="reader">show the finished sketch</span></button>
+    </div>
+    <p class="ink last">p.s. he finally got that petal.</p>
+    <div class="keepsakes">
+      <a href="assets/garden.png" download="Akis_Midnight_Garden.png" class="pencil-link" id="save" target="_blank" rel="noopener">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3q-1 9 .1 17M9 14l7 7 7-7M4 21l.6 6Q14 28 27 27l.4-6M8 29l14-1M17 4l.1 12"/></svg>
+        keep the garden
+      </a>
+      <button type="button" id="again" class="pencil-link">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 13C12 1 27 5 27 16C27 29 12 31 7 21M5 6l.6 8 8-1M21 6q8 4 7 13"/></svg>
+        one more time
+      </button>
+    </div>
+  </section>
+</main>
+</body>
+</html>

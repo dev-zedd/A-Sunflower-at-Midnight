@@ -1,0 +1,244 @@
+<svg class="fold-sketch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240" fill="none" stroke="#504841" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.18" aria-hidden="true" focusable="false">
+  <style>
+    .fold-sketch .fs-light{stroke-width:.78;opacity:.56}
+    .fold-sketch .fs-draft{stroke-width:.84;opacity:.31}
+    .fold-sketch .fs-faint{stroke-width:.64;opacity:.19}
+    .fold-sketch .fs-ear-l{transform-origin:233px 125px;transform:rotate(-31deg)}
+    .fold-sketch .fs-ear-r{transform-origin:252px 123px;transform:rotate(23deg)}
+    .fold-sketch .fs-ask{transform-origin:364px 44px}
+    .fold-sketch .fs-nudge{transform-origin:327px 138px}
+    .fold-sketch .fs-look{transform-origin:317px 127px}
+    .fold-sketch .fs-tail{transform-origin:453px 74px}
+    .fold-sketch .fs-neck{transform-origin:495px 170px}
+    .fold-sketch .fs-corner{transform-origin:454px 152px}
+    .fold-sketch .fs-back{opacity:0}
+    .answered .fold-sketch .fs-ear-l,.answered .fold-sketch .fs-ear-r{transform:rotate(0deg);animation:fs-prick .34s cubic-bezier(.2,1.68,.52,1) both}
+    .answered .fold-sketch .fs-ear-r{animation-delay:.042s}
+    .answered .fold-sketch .fs-ask{opacity:0;animation:fs-hush .28s ease-in both}
+    .answered .fold-sketch .fs-rex{transform:translate(46px,0px);animation:fs-scoot .55s .18s ease-in-out both}
+    .answered .fold-sketch .fs-tail{animation:fs-swish .55s .18s ease-in-out both}
+    .answered .fold-sketch .fs-neck{animation:fs-lift .96s .5s ease-in-out both}
+    .answered .fold-sketch .fs-nudge{transform:rotate(-4deg);animation:fs-nudge .9s .53s ease-in-out both}
+    .answered .fold-sketch .fs-look{animation:fs-lean .94s .5s ease-in-out both}
+    .answered .fold-sketch .fs-corner{transform:rotate(-45deg) scaleY(-1) rotate(45deg);animation:fs-unfold .86s .6s ease-in-out both}
+    .answered .fold-sketch .fs-face{opacity:0;animation:fs-hide-face .86s .6s step-end both}
+    .answered .fold-sketch .fs-back{opacity:1;animation:fs-show-back .86s .6s step-end both}
+    @keyframes fs-prick{from{transform:rotate(-31deg)}to{transform:rotate(0deg)}}
+    .answered .fold-sketch .fs-ear-r{animation-name:fs-prick-r}
+    @keyframes fs-prick-r{from{transform:rotate(23deg)}to{transform:rotate(0deg)}}
+    @keyframes fs-hush{from{transform:scale(1);opacity:1}to{transform:scale(.7);opacity:0}}
+    @keyframes fs-scoot{0%{transform:translate(0)}32%{transform:translate(16px,-6px)}54%{transform:translate(24px,0)}80%{transform:translate(39px,-4px)}100%{transform:translate(46px,0px)}}
+    @keyframes fs-swish{0%,100%{transform:rotate(0deg)}33%,76%{transform:rotate(-14deg)}54%{transform:rotate(1deg)}}
+    @keyframes fs-lift{0%,100%{transform:rotate(0deg)}33%{transform:rotate(6deg)}68%{transform:rotate(-4deg)}}
+    @keyframes fs-nudge{0%{transform:rotate(0deg)}35%{transform:rotate(-13deg)}72%{transform:rotate(5deg)}100%{transform:rotate(-4deg)}}
+    @keyframes fs-lean{0%,100%{transform:rotate(0deg)}55%{transform:rotate(8deg)}}
+    @keyframes fs-unfold{
+      0%{transform:translate(0,0) rotate(-45deg) scaleY(1) rotate(45deg)}
+      24%{transform:translate(2px,-6px) rotate(-45deg) scaleY(1.05) rotate(45deg)}
+      53%{transform:translate(0,0) rotate(-45deg) scaleY(0) rotate(45deg)}
+      94%{transform:translate(0,0) rotate(-45deg) scaleY(-1.015) rotate(45deg)}
+      100%{transform:translate(0,0) rotate(-45deg) scaleY(-1) rotate(45deg)}
+    }
+    @keyframes fs-hide-face{0%{opacity:1}53%,100%{opacity:0}}
+    @keyframes fs-show-back{0%{opacity:0}53%,100%{opacity:1}}
+    @media (prefers-reduced-motion:reduce){
+      .answered .fold-sketch *{animation:none!important}
+      .answered .fold-sketch .fs-nudge{transform:rotate(-4deg)}
+    }
+  </style>
+  <defs>
+    <pattern id="fs-scratch" width="8" height="13" patternUnits="userSpaceOnUse" stroke="currentColor" stroke-width=".76">
+      <path d="M-1 3l3-5M2 8l7-10M6 13l4-5M2 15L9 4M-2 13L6 2M3 3l3-5M-1 6l6-8" opacity=".62"/>
+      <path d="M0 9l5-8M-1 14l8-11M5 13l4-8M4 4L7-1M6 9l5-7" opacity=".28"/>
+    </pattern>
+    <pattern id="fs-charcoal" patternTransform="skewX(4) rotate(4) scale(.75)" width="8" height="13" patternUnits="userSpaceOnUse">
+      <rect width="8" height="13" fill="#383331"/>
+      <path d="M-1 3l3-5M2 8l7-10M6 13l4-5M2 15L9 4M-2 13L6 2M3 3l3-5M-1 6l6-8" stroke="#d4b996" stroke-width=".73" opacity=".48"/>
+      <path d="M0 9l5-8M-1 14l8-11M5 13l4-8M4 4L7-1M6 9l5-7" stroke="#252327" stroke-width=".92"/>
+    </pattern>
+    <pattern id="fs-ochre" patternTransform="skewX(-11) rotate(8) scale(.74)" width="9" height="11" patternUnits="userSpaceOnUse">
+      <rect width="9" height="11" fill="#e6ac4c"/>
+      <path d="M-1 3l4-5M2 8l7-10M6 13l4-5M2 15L9 4M-2 13L6 2M3 3l3-5M-1 6l6-8" stroke="#fff2b6" stroke-width=".97" opacity=".8"/>
+      <path d="M0 9l5-8M-1 14l8-11M5 13l4-8M4 4L7-1M6 9l5-7" stroke="#a45b18" stroke-width=".82" opacity=".56"/>
+    </pattern>
+    <g id="fs-track">
+      <path d="M-3-5Q-3-9-8-12Q-1-11 1-6L6-15Q9-11 5-4Q9-5 14-3Q11 0 6-1Q1 0-1 4Q-9 5-6-1Z" fill="#807369" fill-opacity=".3"/>
+      <path d="M-5-9l4 2M6-13l-6 10M4-7l-8 7M9-3Q5-4-2 2M-2-4l-3 7M7-1l4-2"/>
+    </g>
+    <g id="fs-track-round">
+      <path d="M-9-1C-8-7-4-8 0-8C9-8 12 3 6 7C2 10-10 8-9-1Z" fill="url(#fs-scratch)"/>
+      <path d="M-6 5Q2 10 7 3M-6-4Q-1-10 5-5M-7-8q1-4 4-2m3 0q2-4 4 0m1 2q4-2 4 2M-4 4l8-8M0 4l4-4"/>
+    </g>
+  </defs>
+
+  <!-- Two sets of wandering footprints. -->
+  <g opacity=".64">
+    <g stroke-width="1.36">
+      <use href="#fs-track-round" transform="translate(21 43) rotate(112) scale(.88)" opacity=".5"/>
+      <use href="#fs-track-round" transform="translate(48 70) rotate(104) scale(.99)" opacity=".68"/>
+      <use href="#fs-track-round" transform="translate(82 69) rotate(108)"/>
+      <use href="#fs-track-round" transform="translate(112 94) rotate(92) scale(.97)"/>
+      <use href="#fs-track-round" transform="translate(147 75) rotate(83)"/>
+      <use href="#fs-track-round" transform="translate(181 82) rotate(72)"/>
+      <use href="#fs-track-round" transform="translate(204 56) rotate(53) scale(.95)"/>
+      <use href="#fs-track-round" transform="translate(242 56) rotate(55) scale(.84)" opacity=".8"/>
+      <use href="#fs-track-round" transform="translate(265 24) rotate(78) scale(.69)" opacity=".6"/>
+    </g>
+    <g stroke-width="1.46">
+      <use href="#fs-track" transform="translate(65 11) rotate(77) scale(.55)" opacity=".48"/>
+      <use href="#fs-track" transform="translate(80 31) rotate(82) scale(.6)" opacity=".56"/>
+      <use href="#fs-track" transform="translate(102 32) rotate(77) scale(.57)"/>
+      <use href="#fs-track" transform="translate(119 55) rotate(63) scale(.63)" opacity=".78"/>
+      <use href="#fs-track" transform="translate(140 41) rotate(64) scale(.67)"/>
+      <use href="#fs-track" transform="translate(161 48) rotate(45) scale(.61)"/>
+      <use href="#fs-track" transform="translate(177 26) rotate(27) scale(.66)"/>
+      <use href="#fs-track" transform="translate(202 26) rotate(38) scale(.62)"/>
+      <use href="#fs-track" transform="translate(216 10) rotate(73) scale(.54)" opacity=".52"/>
+    </g>
+  </g>
+  <path class="fs-draft" d="M156 206Q226 201 280 209L263 210M178 207L323 211Q347 209 368 212M199 212q101-4 120 2M247 216l48-2M426 214q68-4 146-2M455 216q26-3 50 0M507 217q57-4 73-2M356 217l59-1M334 214h34M384 210l84-2M398 211l37-1"/>
+  <path class="fs-light" d="M190 205q48 1 91 5M274 212q37-4 83-2M467 212l84-1M506 214l60-3M381 211l43-1"/>
+  <path class="fs-faint" d="M177 202l19 7-5-6 15 7m-3-4 14 5m51-7 16 8-3-4 14 5-4-5 13 6m33-5 12 4m143-4 18 6-7-5 15 3m24-4 8 5-4-5 16 4"/>
+
+  <!-- The corner rotates over its own diagonal crease. -->
+  <g>
+    <path class="fs-draft" d="M336 220q51 0 55 1Q461 147 524 83L522 19m-2 39q-1 25 1 28L388 219l-73-1"/>
+    <path class="fs-light" d="M373 219l16 1Q439 168 521 85L522 45"/>
+    <g class="fs-corner">
+      <g class="fs-face">
+        <path d="M521 85Q438 85 385 82Q390 148 387 219Q459 144 521 85Z" fill="#f7edd9" stroke="#766354" stroke-width="1.25"/>
+        <path class="fs-light" d="M390 224Q391 146 384 78M382 85Q422 87 481 87L519 85M389 218Q457 149 518 89M382 102Q384 122 386 170M405 84l55 1M493 87l34-3"/>
+        <path class="fs-draft" d="M391 93l104-5M424 115l-34 35M458 94l-64 68M420 148l-29 30M455 121l-60 68M422 174l-30 31M400 193l15-20M406 172l-12 10M447 112l17-18M477 97l-11 13M395 104l-1 21M388 97l5 66"/>
+        <path class="fs-light" d="M382 85l2 11-4-7 5 18-4-9 5 16-4-9 6 16-4-9 4 15-5-11 4 16m-2-5 3 10-4-5 4 17-3-8 3 17m10-70 13 4-7-5 12 3-3-2 14 2m77-3-7 5 12-5-5 4"/>
+      </g>
+      <g class="fs-back" transform="matrix(0 -1 -1 0 606 606)">
+        <path d="M521 85L522 219Q467 217 387 219Z" fill="#fcf6eb" stroke="#b6a48d" stroke-width=".82"/>
+        <path class="fs-draft" d="M519 85Q519 131 521 222L478 220M389 218Q437 218 506 216M419 185l22-24"/>
+        <!-- A can and a tiny bowl on the back of the paper. -->
+        <g transform="rotate(6 472 181)" stroke-width=".98">
+          <path d="M462 164Q458 171 460 174L460 199Q461 204 470 204Q479 204 480 201L480 170L477 164Z" fill="url(#fs-charcoal)"/>
+          <path d="M460 177Q470 180 480 177L480 188Q470 191 460 187Z" fill="#b54130" stroke="#883426"/>
+          <path d="M461 162Q466 159 477 162Q481 166 469 166Q459 166 461 162Z" fill="#f6edde"/>
+          <path d="M465 163h6m0 1h4m-13 34q8 3 16 1m-12-31-3 5 6-4m7 4v23" stroke="#f6edde" opacity=".7"/>
+          <path d="M476 161q6-1 4 7m1 8 1 21m-27-7 1 7m6 6q3 3 14 2" class="fs-light"/>
+        </g>
+        <g transform="translate(436 190)">
+          <path d="M-24-3Q-23 7-12 13L-11 17Q-5 19 8 17L9 13Q22 9 24-4" fill="#fbf4e7"/>
+          <path d="M-24-4C-24-12 24-12 24-4S-23 4-24-4Z" fill="#fffaeb"/>
+          <path d="M-21-3Q-18-7-15-3Q-11-10-6-4Q-1-9 4-5Q10-12 15-5L19-4M-18-2Q-14-6-12-2Q-8-5-3-3M3-4q3-3 5 0l4-3 5 4M-10-1q5-3 7 0m4-1q5-3 8 0" stroke="#bb712d"/>
+          <path d="M-4-2Q-8-12-1-12Q5-12 5-2Z" fill="#fffbec"/>
+          <path d="M-2-5Q-3-9 0-9Q2-8 2-4Z" fill="#dca047" stroke="#ad6f27"/>
+          <path d="M5-3l25-29M9-3l27-24M-11 13q11 3 21 0"/>
+          <path d="M-20 3Q-10 7 18 4M-17 6Q-2 10 16 6" stroke="#ad573d"/>
+          <path d="M-20-3l6 1m-4 4 1 5M-15 3l5 8-2-6 5 7-2-4 4 5m-5 2 9 1M21-4q-3 11-11 15M-24-2q0 6 12 16M5-3l24-28" class="fs-light"/>
+          <path d="M-14-11q-4-5 0-8t-1-8M-7-14q-3-4 0-7m5-1q4-3 0-8" class="fs-draft"/>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- The tabby watching her little friend. -->
+  <g>
+    <path class="fs-draft" d="M197 215Q175 173 225 146M197 213C172 187 211 163 219 149M198 207Q181 189 196 172M220 153C211 126 236 106 255 129Q265 138 247 152M205 180Q230 163 230 205M227 120q13-9 25 1M217 163q22 0 26 30"/>
+    <path d="M225 139Q215 155 207 159L211 155Q202 161 196 169L200 161Q192 172 191 177L194 174Q187 187 192 199Q198 212 215 207L232 208L251 208Q260 208 257 204Q256 202 251 202Q247 198 248 191Q250 177 247 169L248 172Q250 165 247 160L251 164Q247 157 250 144Z" fill="url(#fs-ochre)"/>
+    <path d="M219 149Q225 142 239 149Q246 153 248 158Q236 146 214 154ZM203 164Q215 149 236 159Q244 164 248 173Q235 159 200 168ZM193 177Q205 165 217 170Q230 171 240 187Q222 172 194 182Z" fill="#71472c" opacity=".83"/>
+    <path class="fs-light" d="M242 154q-11-5-23-1M201 165q19-14 39 0M196 177q20-14 42 8M192 185Q187 196 200 205M198 200L211 180L192 196L214 174L193 190M210 204l15-15-12 16 11-10-6 11 5-3M231 194l-3 7 5-7 1-7m5 2-4 9 4-5m-6-31 7 9m-29-5 12-13m-8 3-12 13M191 181l8-11M196 181l8-10m23-18 6-4"/>
+    <path d="M201 188C203 168 230 176 228 194Q228 201 221 203Q230 200 234 206M231 207l19 1M234 175Q241 188 239 198L242 206M247 180Q245 196 250 203M250 208q0-4-3-4M254 207l-1-3M212 161l-6 2M235 170l5 7-3-2 4 5" stroke-width=".98"/>
+    <path d="M204 190Q208 175 225 186M208 183Q221 176 226 190M199 197l4-21M204 178l-6 9M226 206l15 2M237 170q8 12 6 20M242 178q4 7 3 14M248 172l-1 13M251 201l2 2M191 184l-2 12M237 194l-2 6M246 196l-3 6" class="fs-light"/>
+    <g class="fs-ear-l">
+      <path d="M229 129Q226 120 232 107Q239 115 239 128" fill="url(#fs-ochre)"/>
+      <path d="M230 125l2-15 5 12-4-6-1 6M228 122q-1-5 5-18" stroke-width=".84"/>
+    </g>
+    <path d="M221 148L225 140L222 142Q222 135 227 129L222 131Q231 119 244 119Q255 119 258 133L264 136L263 139Q261 145 254 145L248 152" fill="url(#fs-ochre)" />
+    <g class="fs-ear-r">
+      <path d="M241 127Q245 117 256 106L254 126" fill="url(#fs-ochre)"/>
+      <path d="M247 124l7-15-3 15M249 123l3-5M244 121l-2 5M248 115l10-11" stroke-width=".88"/>
+    </g>
+    <path d="M248 132q6-5 8-1m-5 0 3 2 1-3M262 138l-3-1 4-1m-2 4-3 1M224 134l12-4-7 5 2-1m-7 5 12-4-8 5M235 121l5 6-1-6" stroke-width="1.32"/>
+    <path class="fs-light" d="M222 144q-3 4-8 7M227 131l-10 5m3 9q4-15 12-18m-5 13 10-8-6 9 8-7-5 8m1 2 7-9-5 9 7-6m-6 8 9-4m-5 4 5-2M250 138q14-7 26-6M251 140q17-5 26 2M252 142q12 0 21 7M241 138l6 2M250 148l-3 6M249 143q9 4 14-4M258 131l-3-6M240 118l-5 1"/>
+    <!-- Curl of tabby tail. -->
+    <path d="M200 197Q210 210 229 210C246 211 254 207 259 202Q266 195 271 200C282 213 244 223 219 218C202 215 194 206 194 198Q195 194 200 197Z" fill="url(#fs-ochre)"/>
+    <path d="M200 206l4-3 4 2-4 5Zm12 8 3-6 5 1-2 8Zm15-4 6 1-1 7-5 1Zm18-2 4 1 2 8-6 1Zm12-4 5-5 6 9-6 5Z" fill="#725039" stroke-width=".78"/>
+    <path d="M190 194q7 29 46 25M199 197q12 15 30 14M234 216q28-3 36-13m-65 5 2 4m6-3 4 5m5-3 3 5m9-5 3 4m6-5 3 4m11-10 3 6" class="fs-light"/>
+  </g>
+
+  <!-- A paw under the edge, a grain of pollen still on the nose. -->
+  <g>
+    <path class="fs-draft" d="M279 209Q257 182 295 143L313 106M289 213C247 192 296 144 299 137M285 205Q267 173 301 166Q321 167 318 195M304 128Q294 100 319 93Q346 87 343 118Q329 132 313 128"/>
+    <path d="M285 195Q274 201 271 199Q267 199 270 194C274 177 263 173 259 183C256 188 252 206 268 208Q284 211 299 203" fill="url(#fs-charcoal)"/>
+    <path d="M260 177Q252 194 261 202M271 188q-5 8 2 10m-11-14-2 13 6-14-4 14 5-11m-3 13 4 3M280 202l-8 1M270 210l16-1" class="fs-light"/>
+    <path d="M310 116Q307 128 299 133L303 127Q293 136 291 146L293 138L287 152L287 147Q272 164 273 182L271 175C269 205 285 214 302 209L332 209Q338 208 335 204Q333 201 324 201Q319 189 323 172Q328 160 338 151L343 137L333 119Z" fill="url(#fs-charcoal)"/>
+    <path d="M299 165Q320 166 312 195L308 203Q320 197 326 205M323 202l-6-21M331 205l1 3m-6-4 1 4M283 184Q281 169 299 165M291 146l6-12 4-4m-7 26 11-16m-14 1 9-9M310 133l12-12m-15 16 3-5M282 188l5-12M302 202l9-14M294 196l6-16" stroke="#201e21" stroke-width="1.3"/>
+    <path d="M276 173q5-18 14-22m-14 26 7-14-8 21m7-11-3 15 9-20m38-14-7 20m6-16 5-3m-9-10 11-11M309 200l5-13m-10-18q5 1 10 10M292 168q13-6 21 6M313 186l-4 8-2 5m6 5 9 1M299 148l11-16M284 165l14-18m-13 27 8-10M289 184l10-11" stroke="#dfc8a9" class="fs-light"/>
+    <path d="M290 140l-9 12m14-13q-11 4-17 20m8-7-7 6m21-29-6 3m5 7 8-19m-6 9 5-14M272 200l-1-14m5-28-6 17M325 169l-3 15m-4 9 5 6m10 3-7-1M275 201q11 13 31 8M318 207l15 1" class="fs-light"/>
+    <g class="fs-look">
+      <path d="M303 122Q301 111 307 100L305 82Q312 84 318 94L326 94L340 82L336 100Q344 103 345 110L352 113Q352 119 345 122Q339 125 335 129L332 136" fill="url(#fs-charcoal)"/>
+      <path d="M307 88l3 10 5-3Zm25 7 5-9-3 12M340 111q1-4 3-4l-1 4ZM345 118l4-1M339 110l-2-2M323 101l7-6M327 97l3-1" stroke="#f9e6c4" stroke-width=".8"/>
+      <path d="M311 108l8-10-4 10 9-11M312 114l-7 7m14-14-8 12 12-12m-5 9 6-5m-3 12 10-10m-29-6 6-6m-3-3-4-19M310 100l-10 4m6 1-10 14m6 0-7 6m7-5-8 10M326 94l16-14m-9 18 3-3m2 5 6 6m-11 22 12-6M341 114q9-5 21-6M340 116q14-4 22 0M341 118q10-1 20 5" class="fs-light"/>
+      <path d="M334 115l7-2m2-1 3-1M335 117l6-1m3 0h3M334 119l6 1m2 0 2 1" stroke="#fff1d4" stroke-width="1.1"/>
+      <path d="M349 111q1-3 4-1 3 3 0 5-4 2-4-4Z" fill="#eab12e" stroke="#c89216" stroke-width=".8"/>
+    </g>
+    <g class="fs-nudge">
+      <path d="M321 137Q338 137 352 118Q369 96 380 94Q385 85 392 89Q398 94 385 101L366 124Q354 143 334 154L323 159" fill="url(#fs-charcoal)"/>
+      <path d="M392 92l-7 5M390 90l-6 4M373 102l-13 18M373 106l-10 15M350 129l-15 13m18-12-12 10M361 116l-6 7M336 143l-11 7m6-1-6 4" stroke="#e6d4b4" class="fs-light"/>
+      <path d="M336 138Q367 104 376 96M344 133l14-15M354 139l17-22M369 114l14-11M382 96q3-7 7-9M387 101q9-5 7-8M347 144l-8 9M341 146l-12 15m-1-5-9 7m27-19-15 11" class="fs-light"/>
+    </g>
+  </g>
+
+  <!-- Brachiosaurus lifts the tip with her long, curved neck. -->
+  <g>
+    <path class="fs-draft" d="M387 100Q411 81 435 108T507 151M440 123Q465 155 504 170M488 177Q482 149 509 145Q542 143 548 173M534 187Q527 203 553 215M522 159Q553 189 597 196M488 174L461 205M496 177l-8 33M537 184Q548 209 561 211"/>
+    <path d="M502 167Q490 176 481 198Q475 205 479 209Q483 212 490 209Q494 204 497 195L515 177M526 173L516 197Q511 202 512 207Q518 211 525 208Q528 204 529 198L538 183" fill="#e8ddcb"/>
+    <path class="fs-light" d="M497 178l-13 20 17-15-17 18 13-9-16 13 10-7-9 10 8-5M480 207l1 2m2-4 1 4m5-1 3-8M526 186l-9 13 11-10-12 14 13-8-10 10 7-3m-9 4 1 3M514 205v3"/>
+    <path d="M484 152Q501 138 522 149Q535 154 550 172Q567 190 594 196Q597 199 588 199Q555 195 534 184Q515 193 494 181L480 170" fill="#fcf6eb"/>
+    <path d="M530 177Q552 190 578 194L555 190Q543 188 535 184Q510 191 496 180L505 177Q513 183 530 177Z" fill="url(#fs-scratch)" opacity=".48"/>
+    <path class="fs-light" d="M499 146Q524 142 545 168T596 198M528 155Q544 170 550 174M578 194Q559 191 540 182M543 182l7 4m-8-5q19 11 47 16M586 197l13 1m-74-13-16 1m19-6-13 2m12-18q17 9 16 16M511 180l8 2m-32-19-3 12"/>
+    <g class="fs-neck">
+      <path d="M499 146C461 152 453 123 432 105C423 97 413 93 401 98L388 103Q382 113 395 115L410 110Q425 109 440 133Q463 169 494 178L500 167" fill="#fcf6eb" stroke="none"/>
+      <path d="M505 145C464 151 460 130 433 106Q418 92 401 97Q396 98 392 102Q384 103 386 109Q387 115 394 115Q398 115 408 110Q423 108 439 131Q457 162 493 179" stroke-width="1.27"/>
+      <path d="M395 114L407 109Q420 103 440 127Q459 151 479 160L493 170Q466 160 441 132Q422 105 409 111L400 114Z" fill="url(#fs-scratch)" stroke="none" opacity=".64"/>
+      <path d="M387 110Q393 114 402 109M389 106l2-1M401 105Q406 98 410 102M403 104q3 2 4-2Q405 101 403 104Z" stroke-width="1.08"/>
+      <path d="M398 99q6-5 14-4m-13 10 5-5m-3 6 9-6m-16 14 16-7q11-4 23 10m-46-7q0 6 7 6M404 113Q419 102 434 124M425 104Q439 111 457 136M418 102C436 105 459 155 495 154M435 118L449 135M433 121Q454 152 473 161M453 142Q470 164 497 170M464 153l15 10m-12-13q10 7 21 8M478 160q5 4 13 5M442 136Q462 167 488 176" class="fs-light"/>
+      <path d="M414 100l4 2m5 1 3 2m4 4 3 3m5 3 2 3m5 5 3 2m6 8 4 2m5 4 4 3m6 2 3 2m7 1 3 1" stroke="#988372" stroke-width="2.2" opacity=".52"/>
+      <path d="M409 110Q421 109 435 128M389 102Q401 91 419 98M427 98l12 10M448 121Q470 151 491 144M481 177l-19-13" class="fs-draft"/>
+    </g>
+    <path d="M492 159Q498 168 495 180Q495 188 491 196Q487 201 488 208Q492 214 506 211Q510 209 507 205L506 197Q505 187 509 175Q512 171 509 164M524 168Q522 177 529 189Q534 194 539 204Q537 211 543 212Q558 213 561 210L555 203Q549 195 548 183Q545 173 537 169" fill="#fcf6eb"/>
+    <path d="M504 194L500 207L493 208L497 196L498 178L503 183ZM530 183L541 191L547 205L542 203Z" fill="url(#fs-scratch)" opacity=".38" stroke="none"/>
+    <path d="M489 208q1-5 5-3l1 6m1-4q4-5 4 4m40-3q3-5 5 2m1 0q3-6 5 1M492 199l3-1m11 0-3-1m34 3 4 1M539 204l2-1" stroke-width="1"/>
+    <path d="M493 163q5 7 0 20m-2 9 4-9m-2 8-4 13m8-18-5 14m5-5-2 7 5-3m2-16 1-9m2 17 3-9m-1 10 1 9m-7 9 5-1m17-46q-2 14 4 23m-2-4 15 19M532 190l1-5 3 7 1-3 4 9m-2-13q8 9 6 16m-1-26 7 19m-1 5 11 12m-18-2 8 2m-20-42q12 3 15 13M509 156Q518 154 525 161" class="fs-light"/>
+    <path d="M498 149l4 2m2-3 3 3m4-2 4 3m3 0 4 3m5 1 3 3m4 1 3 4m4 4 3 2" stroke="#998473" stroke-width="2.9" opacity=".45"/>
+  </g>
+
+  <!-- The hatchling balances on the crease. -->
+  <g class="fs-ask" stroke-width="1.45">
+    <path d="M382 37l-8-3m8 10-12 1m15 5-7 6"/>
+    <path d="M380 36l-6-3m7 11-8 1m9 5-4 6" class="fs-light"/>
+  </g>
+  <g class="fs-rex">
+    <path d="M396 41Q389 19 419 16Q445 19 437 46M435 37Q454 36 469 68M434 46Q414 51 429 76Q445 96 464 76M403 24q17-12 33 5M446 82l27 1M426 81l-17 12M426 88l-6 10" class="fs-draft"/>
+    <path d="M429 62Q417 57 413 71Q406 83 400 85Q396 82 397 78Q386 77 392 87Q394 94 404 92Q411 88 422 80L438 81" fill="#eee5d6"/>
+    <path d="M430 71L417 71L401 90L408 89L435 78Z" fill="url(#fs-scratch)" stroke="none"/>
+    <path d="M391 82q0-6 4 2m-5-1q4-3 5 4M412 76l2-7q6-12 14-7M394 86q1 7 10 4m3-3 11-12" class="fs-light"/>
+    <g class="fs-tail">
+      <path d="M453 58Q466 70 490 72Q511 74 532 64Q537 62 535 66Q510 90 453 82" fill="#fcf6eb"/>
+      <path d="M459 73Q496 86 524 71Q494 86 457 82Z" fill="url(#fs-scratch)" opacity=".67" stroke="none"/>
+      <path d="M462 68Q498 83 533 64M459 63Q505 81 531 64M459 77q47 11 74-12M521 75l-15 5m-38-9 10 4m12-1 16 1m-35 5 11 1" class="fs-light"/>
+      <path d="M470 71l2 2m5-1 3 2m5 0 2 1m5-1 2 1" stroke="#b7a38d" stroke-width="1.68"/>
+    </g>
+    <path d="M434 31Q435 41 444 43Q463 49 465 71Q465 84 451 84Q430 84 426 74Q421 66 423 57Q422 49 415 47L409 43" fill="#fcf6eb"/>
+    <path d="M426 42Q436 40 449 47M434 46Q432 57 435 63Q437 72 453 81L434 79Q418 73 425 51Z" fill="url(#fs-scratch)" stroke="none" opacity=".56"/>
+    <path d="M433 40Q443 41 452 47M441 45q19 9 21 20M426 58q-3 15 7 18M424 63q2 11 13 15M429 49l-5 9 6-7-5 9m4 0 4-5M435 61l4-8m22 16q4 11-8 14m2-1 10-6-5 6M430 73l9 8m-11-18 2 7m18-16q7 3 8 7" class="fs-light"/>
+    <path d="M438 44l1 2m6 1 2 2m6 2 1 3m3 3 2 2m0 3 2 2" stroke="#9b8977" stroke-width="2.6" opacity=".59"/>
+    <path d="M443 73Q436 77 426 85L420 95Q417 91 412 94Q410 94 409 98Q403 99 405 102Q408 108 419 106Q426 105 431 94Q437 87 449 82Q464 77 456 64C450 54 428 56 429 69Q430 81 443 78" fill="#fcf6eb"/>
+    <path d="M433 72Q445 84 454 72Q453 79 445 83Q432 87 424 102L416 106L419 99Z" fill="url(#fs-scratch)" opacity=".66" stroke="none"/>
+    <path d="M410 98q3-4 6 0m-11 3q2-4 7-1M416 104q4-2 4-8M426 85l2 3M429 67q1-9 12-10M434 74q6 7 14 1M428 67q-1 12 12 13M446 81l-10 6M432 86l-8 10m-18 7q14 10 22-6M426 98l7-9M454 62l4 8m-3-4q3 7-2 10" class="fs-light"/>
+    <!-- Short, curled forearms. -->
+    <path d="M425 52Q419 53 417 56Q413 55 411 52Q409 49 406 52L404 55L409 54Q405 57 406 59L411 57Q417 64 424 61M438 53Q432 62 427 63L416 59Q408 56 409 63Q408 66 412 64L414 63L419 66Q423 71 431 68L440 61" fill="#fcf6eb" stroke-width="1.08"/>
+    <path d="M411 52l-4 2m10 4-6-4m15 6 5-1m-20 5q-1-5 4-3m1 1 7 4m-4-4 8 3 8-6m-1 8 7-8" class="fs-light"/>
+    <path d="M434 40Q439 26 427 21Q423 16 414 19L407 18Q400 19 396 26Q388 26 388 35Q389 39 397 39Q400 44 408 46Q421 48 425 54" fill="#fcf6eb"/>
+    <path d="M389 34Q392 38 400 36L407 35L414 36L421 34M421 32l2 4M391 30l2-1M410 26q4-4 10 1M412 27q1 5 5 0Q415 25 412 27Z"/>
+    <path d="M395 36l2 5 2-5ZM404 36l3 5 2-5Z" fill="#fff9ec" stroke-width=".86"/>
+    <path d="M390 30q5-4 10-3M391 25l11-1m-2 2q0-8 13-6m-6 6q5-5 13-1m1-5q14 2 15 14M426 24q9 11 4 17M424 36q5-6 3-9m-5 11 4-3m-29 7 12 2m-6 0 9-1m-13-4 3 1m9-2 5-1m-7 10q9-2 16 6m-12-9 9-6-6 7 7-4-4 6 8-6-4 6 4-3-2 6m3-12 3-9M431 42l3-7m-41 0q12-3 18-1" class="fs-light"/>
+    <path d="M404 21l2 1m17 4 1 2m5-2 2 3m1 1 1 2" stroke="#9b8977" stroke-width="2" opacity=".55"/>
+  </g>
+</svg>

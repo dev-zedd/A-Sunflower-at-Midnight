@@ -1,0 +1,189 @@
+<svg class="dinosaurs" viewBox="0 0 600 610" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" fill="none" stroke="#dfc79e" stroke-linecap="round" stroke-linejoin="round">
+<style>
+.dinosaurs { visibility:hidden; pointer-events:none }
+.blooming .dinosaurs { visibility:visible }
+.dinosaurs .dn-line { stroke-width:1.43; fill:url(#dn-night-pencil) #162235 }
+.dinosaurs .dn-far { stroke-width:1.15; stroke:#b09c81; fill:#101c30 }
+.dinosaurs .dn-etch { stroke-width:.86; opacity:.52 }
+.dinosaurs .dn-study { stroke-width:.76; opacity:.31 }
+.dinosaurs .dn-turn { transform:scaleX(-1) }
+.dinosaurs .dn-head { transform-origin:0 -18px; transform:rotate(16deg) }
+.dinosaurs .dn-wrist { transform-origin:0 -2px; transform:rotate(-16deg) }
+.dinosaurs .dn-spine, .dinosaurs .dn-front { display:none }
+@media (prefers-reduced-motion:no-preference) {
+  .blooming .dinosaurs .dn-ink { animation:dn-ink 5.1s ease-out both }
+  .blooming .dinosaurs .dn-spine { display:inline }
+  .blooming .dinosaurs .dn-still { display:none }
+  .blooming .dinosaurs .dn-reach { animation:dn-reach 5.1s ease-in-out both; transform-origin:0 49px }
+  .blooming .dinosaurs .dn-turn { animation:dn-turn 5.1s step-end both }
+  .blooming .dinosaurs .dn-front { display:inline; animation:dn-face 5.1s step-end both }
+  .blooming .dinosaurs .dn-head { animation:dn-head 5.1s ease-in-out both }
+  .blooming .dinosaurs .dn-wrist { animation:dn-wrist 5.1s ease-in-out both }
+  .blooming .dinosaurs .dn-tail { animation:dn-tail 5.1s ease-in-out both; transform-origin:17px 15px }
+  .blooming .dinosaurs .dn-toes { animation:dn-toes 5.1s ease-in-out both; transform-origin:1px 22px }
+}
+@keyframes dn-ink {
+  0%,13% { opacity:0; transform:translate(8px,10px) }
+  24%,100% { opacity:1; transform:translate(0,0) }
+}
+@keyframes dn-reach {
+  0%,21%,39%,52%,74%,100% { transform:translate(0,0) }
+  25%,37%,55%,72% { transform:scale(1.035,.93) }
+  30%,31% { transform:translate(-2px,-26px) }
+  62% { transform:translate(-6px,-32px) }
+  65% { transform:translate(-3px,-33px) }
+  85%,90% { transform:translate(3px,0) rotate(3deg) }
+}
+@keyframes dn-tail {
+  0%,23%,39%,51%,75%,100% { transform:rotate(0) }
+  30%,63% { transform:rotate(15deg) }
+  36%,71%,86% { transform:rotate(-9deg) }
+}
+@keyframes dn-toes {
+  0%,25%,35%,55%,71%,100% { transform:rotate(0) }
+  30%,64% { transform:rotate(-22deg) }
+}
+@keyframes dn-turn {
+  0% { transform:scaleX(1); opacity:1 }
+  74% { transform:scaleX(1); opacity:0 }
+  78%,100% { transform:scaleX(-1); opacity:1 }
+}
+@keyframes dn-face {
+  0%,78%,100% { opacity:0 }
+  74% { opacity:1 }
+}
+@keyframes dn-head {
+  0%,20% { transform:rotate(20deg) }
+  28%,33%,60%,67% { transform:rotate(57deg) }
+  38%,71% { transform:rotate(5deg) }
+  43%,48% { transform:rotate(-29deg) }
+  53%,75%,79% { transform:rotate(14deg) }
+  85%,90% { transform:rotate(41deg) }
+  100% { transform:rotate(16deg) }
+}
+@keyframes dn-wrist {
+  0%,23%,38%,53%,72% { transform:rotate(-48deg) }
+  30%,33%,61%,66% { transform:rotate(19deg) }
+  44%,49%,79% { transform:rotate(-23deg) }
+  85%,89% { transform:rotate(15deg) }
+  100% { transform:rotate(-16deg) }
+}
+</style>
+<defs>
+  <pattern id="dn-night-pencil" width="16" height="15" patternUnits="userSpaceOnUse">
+    <path stroke="none" fill="#162235" d="M0 0H16V15H0Z"/>
+    <path stroke-width=".77" opacity=".17" d="M-2 8L5-2m-6 14L7 1M0 16l7-9m-4 9 7-10M5 16l14-18m-8 16 6-7m-9-3 4-5M13 2l2-2"/>
+    <path stroke-width=".65" opacity=".08" d="M-1 4l9 10M5 0l4 5m-2-5 9 10m-4 3L6 7M2 1l2 3"/>
+  </pattern>
+  <g id="dn-skull">
+    <path fill="url(#dn-night-pencil)" stroke-width="1.43" d="M3-6.5c-8-5-16 0-20 7-2 4-10 5-12 11-1 4 3 8 8 6 6-2 9-8 17-11l7-2"/>
+    <path stroke-width="1.05" d="M-26 15q2 2 7-.5m-6-5 1.3-.6m9-7q3-4 7-4"/>
+    <path d="M-14 3c0-4 5-5 5-1-2 2-4 2-5 1" fill="#e5d2aa" stroke-width=".8"/>
+    <path d="M-13 2q1-2 1 0" stroke="#0a1325" stroke-width="1.6"/>
+    <path stroke-width=".86" opacity=".52" d="M-21 5q7-13 18-12m-17 10q9-15 21-12m-28 17q-7 8 4 12M-17 14q8-8 17-9m-1-4-3 4m6-3-2 2"/>
+  </g>
+</defs>
+<g class="dn-ink">
+  <!-- Ground lines -->
+  <path class="dn-study" d="M383 545Q423 541 453 542m-49 5l56-5m39-6 76-3m-65 8 38-3m-75-1 50 1M413 544l-8 4m13-5-7 5m13-5-5 4m134-14-10 5m17-5-11 5m-57 1q-3-9-14-12m13 12q-9-7-16-5m-98 0q8 0 14 9m-6-17q6 6 8 16"/>
+  <path class="dn-etch" d="M489 536q18 2 38 0m12-1 28-1m-176 9q22-3 48-1m10 1 18-1"/>
+  <!-- Brachiosaurus, far legs -->
+  <g class="dn-far">
+    <path d="M527 506q8 11 10 20c-5 0-8 3-7 5 4 2 13 1 16 0l1-4-3-15"/>
+    <path d="M502 491q-4 24-10 33c-6 2-9 6-7 8 4 2 13 0 17-1l13-18"/>
+  </g>
+  <path class="dn-etch" d="M497 516l7-8m-8 12 10-9m-13 15 9-10m-13 14 13-10m-10 11 10-8m30-9 6-5m-4 9 6-7m-4 9 5-6m-5 10 6-7m-4 10 4-6m-4 9 6-6"/>
+  <path class="dn-line" d="M498 497c1 12 6 17 16 20 10 4 20 3 29-3 20 9 32 11 50 10-13-4-23-12-35-26-10-12-14-15-27-15"/>
+  <path class="dn-etch" d="M528 480c22 1 27 15 43 29m-19-6c8 8 20 16 38 20m-34-12q7 7 26 12m-67-11q14 6 22 0M519 514l4-6m-1 8 4-7m-1 8 4-7m-1 7 5-7m-2 7 4-6m0 5 3-6m-19-21-5 5m6-2-3 4m-4-6-3 4"/>
+  <path stroke="#baa582" stroke-width="2.2" opacity=".53" d="M529 489l3-1m4 3 1-1m2 6 2-1m4-1 1.7-.6m6 7 1-1m-28-4 2-1"/>
+  <!-- The nape bends forward, keeping the shoulder fixed. -->
+  <g class="dn-spine">
+    <path id="dn-neck" class="dn-line" d="M531 483 C505 477 522 427 487 421 L485 434 C508 452 489 471 498 498">
+      <animate attributeName="d" begin="midnight.click" keyTimes="0;0.3;0.38;0.47;0.56;0.64;0.72;0.79;0.86;0.89;1" values="
+      M531 483 C506 469 549 417 516 405 L514 418 C536 437 501 477 498 498;
+      M531 483 C506 469 549 417 516 405 L514 418 C536 437 501 477 498 498;
+      M531 483 C512 470 546 420 509 411 L507 424 C531 443 501 476 498 498;
+      M531 483 C504 456 547 384 506 374 L504 387 C536 403 493 457 498 498;
+      M531 483 C504 456 552 393 506 385 L504 398 C538 412 492 460 498 498;
+      M531 483 C504 456 552 393 506 385 L504 398 C538 412 492 460 498 498;
+      M531 483 C501 462 552 392 505 378 L503 391 C538 412 489 460 498 498;
+      M531 483 C501 477 526 430 489 420 L487 433 C512 453 485 469 498 498;
+      M531 483 C505 481 505 454 474 449 L472 462 C488 480 481 493 498 498;
+      M531 483 C505 481 505 454 474 449 L472 462 C488 480 481 493 498 498;
+      M531 483 C505 477 522 427 487 421 L485 434 C508 452 489 471 498 498" dur="5.1s" fill="freeze"/>
+    </path>
+    <use href="#dn-neck" transform="translate(1.8 -1.6)" style="fill:none;opacity:.35;stroke-width:.8"/>
+  </g>
+  <g class="dn-still">
+    <path class="dn-line" d="M531 483 C505 477 522 427 487 421 L485 434 C508 452 489 471 498 498"/>
+    <path class="dn-study" d="M531 483 C505 477 522 427 487 421 L485 434 C508 452 489 471 498 498" transform="translate(1.8 -1.6)"/>
+  </g>
+  <path class="dn-study" d="M494 509q16-17 26-16m-21 20 16-16m-7 19 14-17m-25 34 22-5m17-24q-3 24 29 32m-18-26 7 7m-28-30q11-3 22 1m-29 29 10 4m-8-7 12 5m-5-8 6 4m17-13 24 17m-37-30q-11-8-26-6"/>
+  <!-- Weight-bearing legs -->
+  <g class="dn-line">
+    <path d="M511 492c4 9-5 28-7 34-4 0-9 5-7 9 2 2 15 1 18 0 4-3 1-8 2-12 1-7 7-12 4-22"/>
+    <path d="M539 496c-6 7-2 16 6 24l3 6c-6 1-10 6-7 8 4 1 15 .9 18-1 2-3-1-7-3-9-1-11-2-20-8-24"/>
+  </g>
+  <path stroke-width="1.15" d="M501 535q0-3 3-5m1 5q0-3 3-4m36 3q0-4 3-5m1 5q-1-2 2-4"/>
+  <path class="dn-etch" d="M508 494q6 4 1 18l-4 10m12 8c-1-12 11-21 6-31m-7 18 5-8m-7 5 7-10m-6 6 5-8m-6 3 4-6m-4 2 2-3m-9 24q2-1 5 1m41 9-4-3m-11-30c-5 7 1 17 6 21m4 6q3-2 6-1m-14-11 6-7m-4 9 6-6m-4 8 5-6m-4 8 6-6m-4 9 5-6m-3 7 4-4"/>
+  <!-- Snout and crown -->
+  <g class="dn-spine" transform="translate(487 428)">
+    <animateTransform attributeName="transform" type="translate" begin="midnight.click" keyTimes="0;0.3;0.38;0.47;0.56;0.64;0.72;0.79;0.86;0.89;1" values="516 412;516 412;509 418;506 381;506 392;506 392;505 385;489 427;474 456;474 456;487 428" dur="5.1s" fill="freeze"/>
+    <g transform="rotate(-10)">
+      <animateTransform attributeName="transform" type="rotate" begin="midnight.click" keyTimes="0;0.3;0.38;0.47;0.56;0.64;0.72;0.79;0.86;0.89;1" values="-9;-9;-14;2;3;3;5;-5;-15;-15;-10" dur="5.1s" fill="freeze"/>
+      <use href="#dn-skull"/>
+    </g>
+  </g>
+  <use class="dn-still" href="#dn-skull" transform="translate(487 428) rotate(-10)"/>
+  <!-- Hatchling, centered at his shoulder -->
+  <g transform="translate(421 492)">
+    <g class="dn-reach">
+      <path class="dn-far" d="M12 15C-1 7-7 28 5 35l-4 8c-5 2-8 6-4 7l17-1c5-2-3-7 4-12 6-3 7-13 4-16"/>
+      <path class="dn-etch" d="M3 30l11-11M5 33l10-11M7 36l12-12M7 40l11-12M5 45l12-12M8 47l7-9m-9 11q-2-2 2-4"/>
+      <path stroke="none" fill="url(#dn-night-pencil)" d="M-6-17L7-17Q10-1 26 11L22 27-5 12Z"/>
+      <g class="dn-tail">
+        <path class="dn-line" d="M21 6c8 4 18 19 30 22 6 2 11 1 17 1C52 38 36 35 20 28"/>
+        <path class="dn-etch" d="M27 11c22 19 19 21 42 16M26 25q18 12 37 7m-41-6 8-7m-6 9 7-7m-4 8 6-6m-3 7 5-5m-2 6 4-5m-1 6 4-4m0 4 3-3"/>
+      </g>
+      <g class="dn-turn">
+        <g class="dn-wrist">
+          <path class="dn-far" d="M-2-6c-7-3-10 6-12 6l-8-6-2-4m4 5-7-1 3 3-2 1c6 1 8 9 15 8l9-3"/>
+        </g>
+      </g>
+      <path class="dn-line" d="M-6-19C-3-8-12-2-7 11c4 11 13 16 29 17M27 10C16 0 7-3 7-18"/>
+      <path class="dn-etch" d="M-5-5c-10 20 11 31 19 32m-19-20c2 7 4 11 12 14m4-19q19 10 18 16M-5 12l6-8m-4 12 7-10m-5 12 5-8m-2 10 5-7m-3 9 7-7m-6 9 6-5"/>
+      <path stroke="#bfa786" stroke-width="2" opacity=".65" d="M9-3l2-.5m.5 5 1-.5m4 .8 1 .5m3 5 2 .6"/>
+      <path class="dn-study" d="M-9 4c-3 15 15 28 28 26m-11-34q20 12 25 21m-19-9 14 12m-9 5 10 6m-9-9 14 9"/>
+      <g class="dn-toes">
+        <path class="dn-line" d="M12 9C2 5-7 13-6 21c1 5 7 8 8 11l-9 10c-5 0-12 1-13 7 3 2 11 0 18 1 3 0 2-5 6-8l10-9c6-2 9-15 2-19"/>
+        <path class="dn-study" d="M19 15C5-3-20 14-3 31m-2-20q9-8 18-2m-18 23 10-3m-8-9 16 7m-15-10 20 9M-8 38l12-9m-15 11q6-2 12-1"/>
+        <path stroke-width="1.2" d="M-15 49q0-3 4-5m1 5q0-3 3-4M2 32q4 0 6-2"/>
+        <path class="dn-etch" d="M-8 20Q-4 4 12 7M-4 22c0 4 8 10 10 8m-9 10 12-9m-9 9 12-9m-4 6 6-6m-20 9-10 3m32-17 4-7m-8 9 6-10m-8 9 6-11m-7 7 4-8m-6 6 3-6m-5 3 2-4"/>
+      </g>
+      <g class="dn-front">
+        <path class="dn-line" d="M-5-13c-5-6-12-10-11-21 0-5 6-9 11-7l9 1c6-2 12 2 12 8 1 9-5 15-10 19"/>
+        <path class="dn-line" d="M-12-31q3-5 12-4c10 0 13 4 12 11-3 7-6 7-12 6-8 1-13-2-12-13Z"/>
+        <path stroke-width="1.1" d="M-12-27q12 6 24 0M-7-31l2 1m10 0 2-1m-18-5 1 .2m20 0 1-.2"/>
+        <path fill="#e8d3af" d="M-8-25l2 3 1-2m10 0 2 2 1-3"/>
+        <path class="dn-line" d="M-3-5q-7 4-10 0l-1-4-2 3-4-2c-1 6 8 16 14 12m10-9q7 4 10 0l1-4 2 3 3-2c1 6-8 16-14 12"/>
+        <path class="dn-etch" d="M-15-39q-6 7 5 19m13 1 6-2m1-1 4-5m-24 30 8-3m6 2 5-1"/>
+      </g>
+      <g class="dn-turn">
+        <g class="dn-head">
+          <path class="dn-study" d="M-34-40q9-4 19 0 29-9 28 23m-39-6 25-8m-15-10 6 8m-7 7q8 9 18 7m-18 4 8-5"/>
+          <path class="dn-line" d="M11-15C12-27 8-39-1-40c-5-1-8 1-13 1-7 0-13-6-19 2-3 3-2 7 1 9-3 3-2 8 4 9 8 1 17 2 22 7"/>
+          <path stroke-width="1.2" d="M-32-28c8 0 12 5 23 1l5 1m-27-9q1-2 3-1m13 3q4-5 10-2M0-29q5 4 3 11"/>
+          <path d="M-29-27l2 4 2-3m4 1 2 3 2-3" fill="#f5e3bd" stroke-width="1.1"/>
+          <path d="M-12-32q3-4 6 0-2 3-6 0" stroke-width=".9" fill="#e4ce9d"/>
+          <path stroke="#0a1325" stroke-width="2.2" d="M-10-32l.1-.1"/>
+          <path class="dn-etch" d="M-34-37q3-8 15-4m7 0q17-7 23 10m-3-4q6 7 5 18m-47-11q-5 11 12 11m-4-4q11 0 18 5m3-1 5-6m-3 7 4-5m-1 5 4-5m-2 7 3-5m-1 6 4-5m-8-16 3-3m-1 5 3-3m-1 5 3-2"/>
+        </g>
+        <g class="dn-wrist">
+          <path class="dn-line" d="M3-5c-7-1-8 4-10 6l-9-6-3-6c-3 1-1 4-1 6l-5-3c-1 2 1 4 3 6l-2 1c2 2 4 1 6 2 4 3 9 9 13 7l9-5"/>
+          <path class="dn-etch" d="M4-6q-7-3-11 5m-9 2q10 13 18 4m-8 0 3-5m0 4 2-4m-14-3 5 5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</g>
+</svg>
